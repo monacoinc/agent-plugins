@@ -1,853 +1,3149 @@
 {
   "industries": [
-    "Accounting",
-    "Administrative Services",
-    "Advertising",
-    "Advertising Services",
-    "Aerospace",
-    "Aerospace & Defense",
-    "Agricultural Chemical Manufacturing",
-    "Agriculture and Farming",
-    "Agriculture, Construction, Mining Machinery Manufacturing",
-    "Airlines and Aviation",
-    "Alternative Fuel Vehicle Manufacturing",
-    "Alternative investments",
-    "Alternative Medicine",
-    "Ambulance Services",
-    "Amusement Parks and Arcades",
-    "Animal Feed Manufacturing",
-    "Animation and Post-production",
-    "Apparel",
-    "Apparel & Accessories",
-    "Apparel Manufacturing",
-    "Appliances, Electrical, and Electronics Manufacturing",
-    "Application Software",
-    "Apps",
-    "Architectural and Structural Metal Manufacturing",
-    "Architecture and Planning",
-    "Armed Forces",
-    "Artificial Intelligence (AI)",
-    "Artificial Rubber and Synthetic Fiber Manufacturing",
-    "Artists and Writers",
-    "Asset-Based Lending",
-    "Asset Management",
-    "Assistive Technology",
-    "Audio and Video Equipment Manufacturing",
-    "Audiology Services",
-    "Automation",
-    "Automation Machinery Manufacturing",
-    "Automotive software",
-    "Aviation and Aerospace Component Manufacturing",
-    "Baked Goods Manufacturing",
-    "Banking",
-    "Bars, Taverns, and Nightclubs",
-    "Bed-and-Breakfasts, Hostels, Homestays",
-    "Beverage Manufacturing",
-    "Biomass",
-    "Biomedical Research",
-    "Biometrics",
-    "Biotechnology",
-    "Biotechnology Research",
-    "Blockchain and Cryptocurrency",
-    "Blockchain Services",
-    "Boilers, Tanks, and Shipping Container Manufacturing",
-    "Book Publishing",
-    "BPO",
-    "Breweries",
-    "Broadband",
-    "Broadcast Media Production and Distribution",
-    "Building Construction",
-    "Building Equipment Contractors",
-    "Building Finishing Contractors",
-    "Building management software",
-    "Building Products & Equipment",
-    "Building Structure and Exterior Contractors",
-    "Business Brokerage",
-    "Business Consulting and Services",
-    "Business Development Company",
-    "Business Process Outsourcing",
-    "Business/Productivity Software",
-    "Cable",
-    "Cable and Satellite Programming",
-    "Capital Markets",
-    "Casinos",
-    "Caterers",
-    "Catering",
-    "Ceramics",
-    "Certification",
-    "Chemical Manufacturing",
-    "Chemical Raw Materials Manufacturing",
-    "Child Day Care Services",
-    "Chiropractors",
-    "Circuses and Magic Shows",
-    "Civic and Social Organizations",
-    "Civil Engineering",
-    "Claims Adjusting, Actuarial Services",
-    "Claims Management",
-    "Clay and Refractory Products Manufacturing",
-    "Climate and Energy Solutions",
-    "Climate Technology Product Manufacturing",
-    "Clinical Laboratory",
-    "Clothing",
-    "Clothing and Apparel",
-    "Cloud Services",
-    "Coal Mining",
-    "Coffee",
-    "Collection Agencies",
-    "Commerce and Shopping",
-    "Commercial and Industrial Machinery Maintenance",
-    "Commercial and Service Industry Machinery Manufacturing",
-    "Commercial Banking",
-    "Commercial Real Estate",
-    "Communications Equipment Manufacturing",
-    "Community and Lifestyle",
-    "Community Development and Urban Planning",
-    "Community Health",
-    "Community Services",
-    "Compliance",
-    "Computer Games",
-    "Computer Hardware Manufacturing",
-    "Computer Networking Products",
-    "Computers and Electronics Manufacturing",
-    "Confectionery",
-    "Conservation Programs",
-    "Construction",
-    "Construction Hardware Manufacturing",
-    "Consulting",
-    "Consumer Electronics",
-    "Consumer Goods",
-    "Consumer Services",
-    "Content and Publishing",
-    "Convenience stores",
-    "Corporate Banking",
-    "Correctional Institutions",
-    "Cosmetology and Barber Schools",
-    "Courts of Law",
-    "Credit Intermediation",
-    "CRM",
-    "Cryptography",
-    "Cutlery and Handtool Manufacturing",
-    "Cyber Security",
-    "Dairy",
-    "Dairy Product Manufacturing",
-    "Dance Companies",
-    "Data and Analytics",
-    "Data Infrastructure and Analytics",
-    "Data intelligence",
-    "Data Security Software Products",
-    "Defense and Space Manufacturing",
-    "Dentists",
-    "Design",
-    "Desktop Computing Software Products",
-    "Digital Payments",
-    "Direct Lending",
-    "Direct Sales / Multi-Level Marketing",
-    "Distilleries",
-    "Durable Medical Equipment",
-    "E-Commerce",
-    "E-commerce Automation",
-    "Economic Programs",
-    "Education",
-    "Education Administration Programs",
-    "E-Learning",
-    "E-Learning Providers",
-    "Electrical Equipment Manufacturing",
-    "Electric Lighting Equipment Manufacturing",
-    "Electric Power Generation",
-    "Electric Power Transmission, Control, and Distribution",
-    "Electronic and Precision Equipment Maintenance",
-    "Electronics",
-    "Embedded Software Products",
-    "Embedded Systems",
-    "Emergency and Relief Services",
-    "Employee Benefits",
-    "Energy",
-    "Energy services",
-    "Energy Storage",
-    "Engineering Education",
-    "Engineering Services",
-    "Engines and Power Transmission Equipment Manufacturing",
-    "Enterprise Software",
-    "Entertainment",
-    "Entertainment Providers",
-    "Environmental Quality Programs",
-    "Environmental Services",
-    "Equipment Finance",
-    "Equipment Rental Services",
-    "Events",
-    "Events Services",
-    "Executive Offices",
-    "Executive Search Services",
-    "Eyewear",
-    "Fabricated Metal Products",
-    "Facilities Services",
-    "Family Planning Centers",
-    "Farming",
-    "Fashion",
-    "Fashion accessories",
-    "Fashion Accessories Manufacturing",
-    "Fiber Broadband",
-    "Financial Services",
-    "Fine Arts Schools",
-    "FinTech",
-    "Fire Protection",
-    "Fire & Security",
-    "Fisheries",
-    "Flight Training",
-    "Food and Beverage",
-    "Food and Beverage Manufacturing",
-    "Food and Beverage Services",
-    "Food Delivery",
-    "FoodTech",
-    "Footwear and Leather Goods Repair",
-    "Footwear Manufacturing",
-    "Forensic Accounting",
-    "Forestry and Logging",
-    "Foundries",
-    "Franchising",
-    "Freight and Package Transportation",
-    "Fruit and Vegetable Preserves Manufacturing",
-    "Fuel Cell Manufacturing",
-    "Fuel/gasoline",
-    "Fundraising",
-    "Funds and Trusts",
-    "Furniture and Home Furnishings Manufacturing",
-    "Gambling Facilities and Casinos",
-    "Gaming",
-    "Genomics",
-    "Glass, Ceramics and Concrete Manufacturing",
-    "Glass Product Manufacturing",
-    "Golf Courses and Country Clubs",
-    "Government Administration",
-    "Government and Military",
-    "Government Relations Services",
-    "Grocery Retail",
-    "Ground Passenger Transportation",
-    "Hardware",
-    "Health and Human Services",
-    "Health Care",
-    "Healthcare IT",
-    "Health Diagnostics",
-    "Health & Wellness",
-    "Hearing Aids",
-    "Hearing Care",
-    "Higher Education",
-    "Highway, Street, and Bridge Construction",
-    "Historical Sites",
-    "Holding Companies",
-    "Home Health Care Services",
-    "Home Health / Elder & Disabled Care",
-    "Horticulture",
-    "Hospital",
-    "Hospitality",
-    "Hospitals",
-    "Hospitals and Health Care",
-    "Hotels",
-    "Hotels and Motels",
-    "Household and Institutional Furniture Manufacturing",
-    "Household Appliance Manufacturing",
-    "Household Services",
-    "Housing and Community Development",
-    "Housing Programs",
-    "Human Resources Services",
-    "HVAC",
-    "HVAC and Refrigeration Equipment Manufacturing",
-    "Hydroelectric Power Generation",
-    "Identity & Access Management",
-    "Imaging",
-    "Individual and Family Services",
-    "Industrial Automation",
-    "Industrial Components",
-    "Industrial Engineering",
-    "Industrial equipment",
-    "Industrial Machinery Manufacturing",
-    "Industrial Manufacturing",
-    "Industry Associations",
-    "Information management",
-    "Information Services",
-    "Information Technology",
-    "Inspection",
-    "Insurance",
-    "Insurance Agencies and Brokerages",
-    "Insurance and Employee Benefit Funds",
-    "Insurance Carriers",
-    "International Affairs",
-    "International Trade and Development",
-    "Internet Publishing",
-    "Internet Retail / E-commerce",
-    "Internet Service Provider",
-    "Internet Services",
-    "Investment Advice",
-    "Investment Banking",
-    "Investment Management",
-    "IT Consulting",
-    "IT Services",
-    "IT Services and IT Consulting",
-    "IT System Custom Software Development",
-    "IT System Data Services",
-    "IT System Installation and Disposal",
-    "IT System Operations and Maintenance",
-    "IT System Testing and Evaluation",
-    "IT System Training and Support",
-    "Janitorial Services",
-    "Jewelry",
-    "Laboratory Automation",
-    "Laboratory Services",
-    "Laboratory Testing",
-    "Landscaping Services",
-    "Language Schools",
-    "Laundry and Drycleaning Services",
-    "Law Enforcement",
-    "Leasing Non-residential Real Estate",
-    "Leasing Residential Real Estate",
-    "Leather Product Manufacturing",
-    "Legal",
-    "Legal Services",
-    "Legislative Offices",
-    "Lending and Investments",
-    "Library automation",
-    "Library software",
-    "Life Sciences",
-    "Lime and Gypsum Products Manufacturing",
-    "Loan Brokers",
-    "Local Government",
-    "Machinery Manufacturing",
-    "M&A Communications",
-    "Magnetic and Optical Media Manufacturing",
-    "Manufactured housing communities",
-    "Manufacturing",
-    "Marinas",
-    "Maritime Transportation",
-    "Marketing and Advertising",
-    "Marketing Automation",
-    "Marketing Services",
-    "Market Research",
-    "Mattress and Blinds Manufacturing",
-    "Measuring and Control Instrument Manufacturing",
-    "Meat Products Manufacturing",
-    "Mechanical Engineering",
-    "Media",
-    "Media and Entertainment",
-    "Media and Telecommunications",
-    "Media Production",
-    "Medical",
-    "Medical and Diagnostic Laboratories",
-    "Medical Device",
-    "Medical Devices",
-    "Medical Education",
-    "Medical Equipment Manufacturing",
-    "Medical/Integrative Medicine",
-    "Medical Practices",
-    "Medical Research",
-    "Medical Technology",
-    "Mental Health Care",
-    "Mergers & Acquisitions",
-    "Messaging and Telecommunications",
-    "Metal Ore Mining",
-    "Metal Treatments",
-    "Metal Valve, Ball, and Roller Manufacturing",
-    "Metalworking Machinery Manufacturing",
-    "Military",
-    "Military and International Affairs",
-    "Mining",
-    "Mobile",
-    "Mobile App",
-    "Mobile Computing Software Products",
-    "Mobile Food Services",
-    "Mortgage banking",
-    "Mortgage lending",
-    "Motor Vehicle Manufacturing",
-    "Motor Vehicle Parts Manufacturing",
-    "Movies and Sound Recording",
-    "Movies, Videos and Sound",
-    "Municipal Services",
-    "Museums",
-    "Museums, Historical Sites, and Zoos",
-    "Music and Audio",
-    "Musicians",
-    "National Security",
-    "Natural Gas Distribution",
-    "Natural Gas Extraction",
-    "Natural Resources",
-    "Navigation and Mapping",
-    "Network Services",
-    "Newspaper Publishing",
-    "Non-destructive testing",
-    "Nonmetallic Mineral Mining",
-    "Non Profit",
-    "Non-profit Organizations",
-    "Nonresidential Building Construction",
-    "Nuclear Electric Power Generation",
-    "Nursing Homes and Residential Care Facilities",
-    "Nutritional Supplements",
-    "Office Administration",
-    "Office Equipment",
-    "Office Furniture and Fixtures Manufacturing",
-    "Oil and Coal Product Manufacturing",
-    "Oil and Gas",
-    "Oil Extraction",
-    "Oil, Gas, and Mining",
-    "Online Audio and Video Media",
-    "Optical instruments",
-    "Optometrists",
-    "Outpatient Care Centers",
-    "Packaged Foods",
-    "Packaging and Containers Manufacturing",
-    "Paint, Coating, and Adhesive Manufacturing",
-    "Paper and Forest Product Manufacturing",
-    "Payments",
-    "Pediatric Care",
-    "Pension Funds",
-    "Performing Arts",
-    "Performing Arts and Spectator Sports",
-    "Periodical Publishing",
-    "Personal and Laundry Services",
-    "Personal Care Product Manufacturing",
-    "Personal Care Services",
-    "Pet Services",
-    "Pharmaceutical",
-    "Pharmaceutical Manufacturing",
-    "Philanthropic Fundraising Services",
-    "Photography Services",
-    "Physical, Occupational and Speech Therapists",
-    "Physicians",
-    "Plastics and Rubber Product Manufacturing",
-    "Plastics Manufacturing",
-    "Platforms",
-    "Political Organizations",
-    "Postal Services",
-    "Precision instruments",
-    "Prescribed Pediatric Extended Care",
-    "Primary and Secondary Education",
-    "Primary Metal Manufacturing",
-    "Printing Services",
-    "Privacy and Security",
-    "Private debt",
-    "Private equity",
-    "Productivity Software",
-    "Professional Organizations",
-    "Professional Services",
-    "Professional Training and Coaching",
-    "Public Administration",
-    "Public Assistance Programs",
-    "Public Health",
-    "Public Policy Offices",
-    "Public Relations and Communications Services",
-    "Public Safety",
-    "Public Sector",
-    "Racetracks",
-    "Radio frequency",
-    "Railroad Equipment Manufacturing",
-    "Rail Transportation",
-    "Ranching",
-    "Ranching and Fisheries",
-    "Real Estate",
-    "Real Estate Agents and Brokers",
-    "Real Estate and Equipment Rental Services",
-    "Real Estate Investment Trust",
-    "Real estate technology",
-    "Recreational Facilities",
-    "Refrigeration",
-    "Rehabilitation",
-    "Religious Institutions",
-    "Renewable Energy",
-    "Renewable Energy Equipment Manufacturing",
-    "Renewable Energy Semiconductor Manufacturing",
-    "Renewables & Environment",
-    "Repair and Maintenance",
-    "Research",
-    "Research Services",
-    "Residential Building Construction",
-    "Restaurants",
-    "Retail",
-    "Retail Apparel and Fashion",
-    "Retail Art Dealers",
-    "Retail Art Supplies",
-    "Retail Banking",
-    "Retail Books and Printed News",
-    "Retail Building Materials and Garden Equipment",
-    "Retail Florists",
-    "Retail Furniture and Home Furnishings",
-    "Retail Gasoline",
-    "Retail Groceries",
-    "Retail Health and Personal Care Products",
-    "Retail Luxury Goods and Jewelry",
-    "Retail Motor Vehicles",
-    "Retail Musical Instruments",
-    "Retail Office Equipment",
-    "Retail Office Supplies and Stationery",
-    "Retail Recyclable Materials and Used Merchandise",
-    "Retirement services",
-    "Reupholstery and Furniture Repair",
-    "Risk Management",
-    "Robotics",
-    "Robot Manufacturing",
-    "Rubber Products Manufacturing",
-    "Rugged Computing",
-    "RV resorts",
-    "SaaS",
-    "Sales and Marketing",
-    "Sales Automation",
-    "Satellite Telecommunications",
-    "Savings Institutions",
-    "Science and Engineering",
-    "Scientific Research and Development",
-    "Seafood Product Manufacturing",
-    "Secretarial Schools",
-    "Securities and Commodity Exchanges",
-    "Security",
-    "Security and Investigations",
-    "Security Guards and Patrol Services",
-    "Security Systems Services",
-    "Semiconductor equipment",
-    "Semiconductor Manufacturing",
-    "Semiconductors",
-    "Services for the Elderly and Disabled",
-    "Shipbuilding",
-    "Skiing Facilities",
-    "Smart Cards",
-    "Smart Meter Manufacturing",
-    "Soap and Cleaning Product Manufacturing",
-    "Social Care",
-    "Social Impact",
-    "Software",
-    "Software Development",
-    "Software Engineering",
-    "Solar",
-    "Solar Electric Power Generation",
-    "Solar Energy",
-    "Sound Recording",
-    "Space Research and Technology",
-    "Space Systems",
-    "Specialized Design Services",
-    "Specialty Finance",
-    "Specialty Retail",
-    "Specialty Trade Contractors",
-    "Spectator Sports",
-    "Sporting Goods Manufacturing",
-    "Sports",
-    "Sports and Recreation Instruction",
-    "Sports Teams and Clubs",
-    "Spring and Wire Product Manufacturing",
-    "Staffing and Recruiting",
-    "Streaming",
-    "Structured Finance",
-    "Subdivision of Land",
-    "Sugar and Confectionery Product Manufacturing",
-    "Supermarkets",
-    "Sustainability",
-    "Sustainability Services",
-    "Systems Integration",
-    "Technical and Vocational Training",
-    "Technology",
-    "Technology, Information and Internet",
-    "Technology, Information and Media",
-    "Telecommunications",
-    "Telecommunications Carriers",
-    "Telephone Call Centers",
-    "Temporary Help Services",
-    "Testing",
-    "Textile Manufacturing",
-    "Theater Companies",
-    "Tobacco Manufacturing",
-    "Transaction Banking",
-    "Translation and Localization",
-    "Transportation",
-    "Transportation Equipment Manufacturing",
-    "Transportation, Logistics, Supply Chain and Storage",
-    "Transportation Programs",
-    "Travel and Tourism",
-    "Travel Arrangements",
-    "Truck Transportation",
-    "Trusts and Estates",
-    "Turned Products and Fastener Manufacturing",
-    "Urban Transit Services",
-    "Utilities",
-    "Utilities Administration",
-    "Utility System Construction",
-    "Vehicle Repair and Maintenance",
-    "Vendor Finance",
-    "Venture Capital and Private Equity Principals",
-    "Veterinary Services",
-    "Video",
-    "Vocational Rehabilitation Services",
-    "Warehousing and Storage",
-    "Waste Collection",
-    "Waste Treatment and Disposal",
-    "Water, Waste, Steam, and Air Conditioning Services",
-    "Wealth Management",
-    "Wellness and Fitness Services",
-    "Wholesale",
-    "Wholesale Alcoholic Beverages",
-    "Wholesale Apparel and Sewing Supplies",
-    "Wholesale Appliances, Electrical, and Electronics",
-    "Wholesale Building Materials",
-    "Wholesale Chemical and Allied Products",
-    "Wholesale Computer Equipment",
-    "Wholesale Drugs and Sundries",
-    "Wholesale Food and Beverage",
-    "Wholesale Footwear",
-    "Wholesale Furniture and Home Furnishings",
-    "Wholesale Hardware, Plumbing, Heating Equipment",
-    "Wholesale Import and Export",
-    "Wholesale Luxury Goods and Jewelry",
-    "Wholesale Machinery",
-    "Wholesale Metals and Minerals",
-    "Wholesale Motor Vehicles and Parts",
-    "Wholesale Paper Products",
-    "Wholesale Petroleum and Petroleum Products",
-    "Wholesale Photography Equipment and Supplies",
-    "Wholesale Raw Farm Products",
-    "Wholesale Recyclable Materials",
-    "Wind",
-    "Wind Electric Power Generation",
-    "Wineries",
-    "Wireless Services",
-    "Women's Handbag Manufacturing",
-    "Wood Product Manufacturing",
-    "Writing and Editing",
-    "X-ray technology",
-    "Zoos and Botanical Gardens"
+    {
+      "value": "Professional Services",
+      "count": 1107056
+    },
+    {
+      "value": "Manufacturing",
+      "count": 614121
+    },
+    {
+      "value": "Construction",
+      "count": 609396
+    },
+    {
+      "value": "Health Care",
+      "count": 598572
+    },
+    {
+      "value": "IT Services and IT Consulting",
+      "count": 584359
+    },
+    {
+      "value": "Business Consulting and Services",
+      "count": 572164
+    },
+    {
+      "value": "Education",
+      "count": 515954
+    },
+    {
+      "value": "Retail",
+      "count": 497907
+    },
+    {
+      "value": "Financial Services",
+      "count": 479694
+    },
+    {
+      "value": "Wellness and Fitness Services",
+      "count": 430649
+    },
+    {
+      "value": "Real Estate",
+      "count": 419064
+    },
+    {
+      "value": "Consumer Services",
+      "count": 392207
+    },
+    {
+      "value": "Software Development",
+      "count": 368995
+    },
+    {
+      "value": "Software",
+      "count": 344009
+    },
+    {
+      "value": "Information Technology",
+      "count": 326329
+    },
+    {
+      "value": "Administrative Services",
+      "count": 319914
+    },
+    {
+      "value": "Community and Lifestyle",
+      "count": 310009
+    },
+    {
+      "value": "Hospitals and Health Care",
+      "count": 288145
+    },
+    {
+      "value": "Consumer Goods",
+      "count": 286496
+    },
+    {
+      "value": "Professional Training and Coaching",
+      "count": 266574
+    },
+    {
+      "value": "Advertising",
+      "count": 246738
+    },
+    {
+      "value": "Non-profit Organizations",
+      "count": 244015
+    },
+    {
+      "value": "Food and Beverage",
+      "count": 239169
+    },
+    {
+      "value": "Marketing Services",
+      "count": 234308
+    },
+    {
+      "value": "Hospitality",
+      "count": 230036
+    },
+    {
+      "value": "Advertising Services",
+      "count": 228233
+    },
+    {
+      "value": "Technology, Information and Internet",
+      "count": 224316
+    },
+    {
+      "value": "Media and Entertainment",
+      "count": 223628
+    },
+    {
+      "value": "Medical Practices",
+      "count": 202935
+    },
+    {
+      "value": "Restaurants",
+      "count": 193471
+    },
+    {
+      "value": "Commerce and Shopping",
+      "count": 188512
+    },
+    {
+      "value": "Consulting",
+      "count": 179103
+    },
+    {
+      "value": "Events",
+      "count": 173667
+    },
+    {
+      "value": "Wholesale",
+      "count": 168065
+    },
+    {
+      "value": "Individual and Family Services",
+      "count": 167529
+    },
+    {
+      "value": "Food and Beverage Services",
+      "count": 165675
+    },
+    {
+      "value": "Social Impact",
+      "count": 164626
+    },
+    {
+      "value": "Design",
+      "count": 160652
+    },
+    {
+      "value": "Transportation",
+      "count": 160470
+    },
+    {
+      "value": "Legal Services",
+      "count": 156594
+    },
+    {
+      "value": "Civic and Social Organizations",
+      "count": 152552
+    },
+    {
+      "value": "Transportation, Logistics, Supply Chain and Storage",
+      "count": 135920
+    },
+    {
+      "value": "Entertainment Providers",
+      "count": 134600
+    },
+    {
+      "value": "Media Production",
+      "count": 130194
+    },
+    {
+      "value": "Environmental Services",
+      "count": 121509
+    },
+    {
+      "value": "Motor Vehicle Manufacturing",
+      "count": 118445
+    },
+    {
+      "value": "Architecture and Planning",
+      "count": 115285
+    },
+    {
+      "value": "Insurance",
+      "count": 113970
+    },
+    {
+      "value": "Events Services",
+      "count": 111368
+    },
+    {
+      "value": "Sustainability",
+      "count": 110628
+    },
+    {
+      "value": "Sports",
+      "count": 105952
+    },
+    {
+      "value": "Staffing and Recruiting",
+      "count": 103407
+    },
+    {
+      "value": "Energy",
+      "count": 101837
+    },
+    {
+      "value": "Machinery Manufacturing",
+      "count": 100364
+    },
+    {
+      "value": "Accounting",
+      "count": 97530
+    },
+    {
+      "value": "Artificial Intelligence (AI)",
+      "count": 96557
+    },
+    {
+      "value": "Higher Education",
+      "count": 92082
+    },
+    {
+      "value": "Food and Beverage Manufacturing",
+      "count": 87253
+    },
+    {
+      "value": "Sales and Marketing",
+      "count": 86403
+    },
+    {
+      "value": "Telecommunications",
+      "count": 85054
+    },
+    {
+      "value": "Government and Military",
+      "count": 84924
+    },
+    {
+      "value": "Travel Arrangements",
+      "count": 83218
+    },
+    {
+      "value": "Education Administration Programs",
+      "count": 82894
+    },
+    {
+      "value": "Retail Art Supplies",
+      "count": 80044
+    },
+    {
+      "value": "Travel and Tourism",
+      "count": 78191
+    },
+    {
+      "value": "Science and Engineering",
+      "count": 75888
+    },
+    {
+      "value": "Spectator Sports",
+      "count": 74529
+    },
+    {
+      "value": "Investment Management",
+      "count": 73469
+    },
+    {
+      "value": "Civil Engineering",
+      "count": 72180
+    },
+    {
+      "value": "Farming",
+      "count": 71247
+    },
+    {
+      "value": "E-Commerce",
+      "count": 70775
+    },
+    {
+      "value": "Specialized Design Services",
+      "count": 70744
+    },
+    {
+      "value": "Retail Apparel and Fashion",
+      "count": 70352
+    },
+    {
+      "value": "Biotechnology",
+      "count": 69351
+    },
+    {
+      "value": "Human Resources Services",
+      "count": 68857
+    },
+    {
+      "value": "Mental Health Care",
+      "count": 68625
+    },
+    {
+      "value": "Hardware",
+      "count": 68259
+    },
+    {
+      "value": "Facilities Services",
+      "count": 67597
+    },
+    {
+      "value": "Oil and Gas",
+      "count": 66812
+    },
+    {
+      "value": "Primary and Secondary Education",
+      "count": 65557
+    },
+    {
+      "value": "Content and Publishing",
+      "count": 64117
+    },
+    {
+      "value": "Government Administration",
+      "count": 62818
+    },
+    {
+      "value": "E-Learning Providers",
+      "count": 62137
+    },
+    {
+      "value": "Automation Machinery Manufacturing",
+      "count": 61797
+    },
+    {
+      "value": "Appliances, Electrical, and Electronics Manufacturing",
+      "count": 59338
+    },
+    {
+      "value": "Industrial Machinery Manufacturing",
+      "count": 57414
+    },
+    {
+      "value": "Agriculture and Farming",
+      "count": 57318
+    },
+    {
+      "value": "Research Services",
+      "count": 56369
+    },
+    {
+      "value": "Engineering Services",
+      "count": 56243
+    },
+    {
+      "value": "Recreational Facilities",
+      "count": 55616
+    },
+    {
+      "value": "Freight and Package Transportation",
+      "count": 54596
+    },
+    {
+      "value": "Data and Analytics",
+      "count": 54113
+    },
+    {
+      "value": "Utilities",
+      "count": 52326
+    },
+    {
+      "value": "Medical Equipment Manufacturing",
+      "count": 51533
+    },
+    {
+      "value": "Information Services",
+      "count": 51452
+    },
+    {
+      "value": "Apparel Manufacturing",
+      "count": 51188
+    },
+    {
+      "value": "Clothing and Apparel",
+      "count": 49767
+    },
+    {
+      "value": "Religious Institutions",
+      "count": 49298
+    },
+    {
+      "value": "Apps",
+      "count": 47018
+    },
+    {
+      "value": "Security and Investigations",
+      "count": 46227
+    },
+    {
+      "value": "Retail Office Supplies and Stationery",
+      "count": 45399
+    },
+    {
+      "value": "Commercial Real Estate",
+      "count": 45104
+    },
+    {
+      "value": "Banking",
+      "count": 44218
+    },
+    {
+      "value": "Pharmaceutical Manufacturing",
+      "count": 43728
+    },
+    {
+      "value": "Medical",
+      "count": 43122
+    },
+    {
+      "value": "Fabricated Metal Products",
+      "count": 43110
+    },
+    {
+      "value": "Lending and Investments",
+      "count": 42988
+    },
+    {
+      "value": "Furniture and Home Furnishings Manufacturing",
+      "count": 42785
+    },
+    {
+      "value": "Electrical Equipment Manufacturing",
+      "count": 42516
+    },
+    {
+      "value": "Printing Services",
+      "count": 42261
+    },
+    {
+      "value": "Mining",
+      "count": 41517
+    },
+    {
+      "value": "Consumer Electronics",
+      "count": 41148
+    },
+    {
+      "value": "Non Profit",
+      "count": 40603
+    },
+    {
+      "value": "Truck Transportation",
+      "count": 40321
+    },
+    {
+      "value": "Public Relations and Communications Services",
+      "count": 38721
+    },
+    {
+      "value": "Venture Capital and Private Equity Principals",
+      "count": 38465
+    },
+    {
+      "value": "Internet Services",
+      "count": 36938
+    },
+    {
+      "value": "Musicians",
+      "count": 36714
+    },
+    {
+      "value": "Gaming",
+      "count": 36306
+    },
+    {
+      "value": "Wholesale Building Materials",
+      "count": 36225
+    },
+    {
+      "value": "Textile Manufacturing",
+      "count": 35629
+    },
+    {
+      "value": "Specialty Retail",
+      "count": 35216
+    },
+    {
+      "value": "Chemical Manufacturing",
+      "count": 33169
+    },
+    {
+      "value": "Music and Audio",
+      "count": 33126
+    },
+    {
+      "value": "International Trade and Development",
+      "count": 33004
+    },
+    {
+      "value": "Wholesale Import and Export",
+      "count": 32841
+    },
+    {
+      "value": "Biotechnology Research",
+      "count": 32293
+    },
+    {
+      "value": "Personal Care Product Manufacturing",
+      "count": 32099
+    },
+    {
+      "value": "Performing Arts",
+      "count": 31424
+    },
+    {
+      "value": "Online Audio and Video Media",
+      "count": 31249
+    },
+    {
+      "value": "Broadcast Media Production and Distribution",
+      "count": 31145
+    },
+    {
+      "value": "Book Publishing",
+      "count": 30398
+    },
+    {
+      "value": "Marketing and Advertising",
+      "count": 29329
+    },
+    {
+      "value": "Enterprise Software",
+      "count": 29165
+    },
+    {
+      "value": "Technology, Information and Media",
+      "count": 28125
+    },
+    {
+      "value": "Mechanical Engineering",
+      "count": 28121
+    },
+    {
+      "value": "Legal",
+      "count": 28116
+    },
+    {
+      "value": "Public Safety",
+      "count": 27384
+    },
+    {
+      "value": "Privacy and Security",
+      "count": 26965
+    },
+    {
+      "value": "Electronics",
+      "count": 26547
+    },
+    {
+      "value": "Renewable Energy Equipment Manufacturing",
+      "count": 24969
+    },
+    {
+      "value": "Market Research",
+      "count": 24582
+    },
+    {
+      "value": "Veterinary Services",
+      "count": 24426
+    },
+    {
+      "value": "Retail Luxury Goods and Jewelry",
+      "count": 23730
+    },
+    {
+      "value": "Medical Device",
+      "count": 22951
+    },
+    {
+      "value": "Industrial Automation",
+      "count": 22809
+    },
+    {
+      "value": "Industrial Manufacturing",
+      "count": 22738
+    },
+    {
+      "value": "Computer Games",
+      "count": 22302
+    },
+    {
+      "value": "Security",
+      "count": 21599
+    },
+    {
+      "value": "Industrial Engineering",
+      "count": 21456
+    },
+    {
+      "value": "Plastics Manufacturing",
+      "count": 21283
+    },
+    {
+      "value": "Aviation and Aerospace Component Manufacturing",
+      "count": 21173
+    },
+    {
+      "value": "Airlines and Aviation",
+      "count": 21013
+    },
+    {
+      "value": "Cyber Security",
+      "count": 20672
+    },
+    {
+      "value": "Artists and Writers",
+      "count": 20305
+    },
+    {
+      "value": "Health and Human Services",
+      "count": 20277
+    },
+    {
+      "value": "Retail Office Equipment",
+      "count": 20034
+    },
+    {
+      "value": "Household Appliance Manufacturing",
+      "count": 19928
+    },
+    {
+      "value": "Packaging and Containers Manufacturing",
+      "count": 19688
+    },
+    {
+      "value": "SaaS",
+      "count": 19500
+    },
+    {
+      "value": "Renewable Energy Semiconductor Manufacturing",
+      "count": 19371
+    },
+    {
+      "value": "Messaging and Telecommunications",
+      "count": 18806
+    },
+    {
+      "value": "Writing and Editing",
+      "count": 18606
+    },
+    {
+      "value": "Payments",
+      "count": 18602
+    },
+    {
+      "value": "Renewable Energy",
+      "count": 18051
+    },
+    {
+      "value": "Fashion",
+      "count": 17999
+    },
+    {
+      "value": "E-Learning",
+      "count": 17911
+    },
+    {
+      "value": "Pharmaceutical",
+      "count": 17709
+    },
+    {
+      "value": "Maritime Transportation",
+      "count": 16780
+    },
+    {
+      "value": "Software Engineering",
+      "count": 16690
+    },
+    {
+      "value": "Compliance",
+      "count": 16593
+    },
+    {
+      "value": "Photography Services",
+      "count": 16472
+    },
+    {
+      "value": "Retail Groceries",
+      "count": 16460
+    },
+    {
+      "value": "Mobile",
+      "count": 15903
+    },
+    {
+      "value": "IT System Custom Software Development",
+      "count": 15734
+    },
+    {
+      "value": "Sporting Goods Manufacturing",
+      "count": 15452
+    },
+    {
+      "value": "Computers and Electronics Manufacturing",
+      "count": 14653
+    },
+    {
+      "value": "Risk Management",
+      "count": 14387
+    },
+    {
+      "value": "Philanthropic Fundraising Services",
+      "count": 14280
+    },
+    {
+      "value": "Alternative Medicine",
+      "count": 14237
+    },
+    {
+      "value": "Video",
+      "count": 14211
+    },
+    {
+      "value": "Computer Hardware Manufacturing",
+      "count": 14190
+    },
+    {
+      "value": "Law Enforcement",
+      "count": 13628
+    },
+    {
+      "value": "Telecommunications Carriers",
+      "count": 13607
+    },
+    {
+      "value": "Museums, Historical Sites, and Zoos",
+      "count": 13259
+    },
+    {
+      "value": "Data Security Software Products",
+      "count": 13133
+    },
+    {
+      "value": "Executive Offices",
+      "count": 13127
+    },
+    {
+      "value": "Beverage Manufacturing",
+      "count": 13034
+    },
+    {
+      "value": "Hospital",
+      "count": 13012
+    },
+    {
+      "value": "Entertainment",
+      "count": 12838
+    },
+    {
+      "value": "FinTech",
+      "count": 12474
+    },
+    {
+      "value": "Retail Health and Personal Care Products",
+      "count": 12421
+    },
+    {
+      "value": "Translation and Localization",
+      "count": 12289
+    },
+    {
+      "value": "Leasing Non-residential Real Estate",
+      "count": 12044
+    },
+    {
+      "value": "Apparel",
+      "count": 12018
+    },
+    {
+      "value": "Natural Resources",
+      "count": 11949
+    },
+    {
+      "value": "Investment Banking",
+      "count": 11644
+    },
+    {
+      "value": "CRM",
+      "count": 11580
+    },
+    {
+      "value": "Asset Management",
+      "count": 11542
+    },
+    {
+      "value": "Defense and Space Manufacturing",
+      "count": 11503
+    },
+    {
+      "value": "Solar",
+      "count": 11131
+    },
+    {
+      "value": "Sports Teams and Clubs",
+      "count": 10935
+    },
+    {
+      "value": "Capital Markets",
+      "count": 10895
+    },
+    {
+      "value": "Blockchain and Cryptocurrency",
+      "count": 10783
+    },
+    {
+      "value": "Data Infrastructure and Analytics",
+      "count": 10591
+    },
+    {
+      "value": "Health Diagnostics",
+      "count": 10199
+    },
+    {
+      "value": "Newspaper Publishing",
+      "count": 10056
+    },
+    {
+      "value": "Wineries",
+      "count": 9658
+    },
+    {
+      "value": "Internet Publishing",
+      "count": 9406
+    },
+    {
+      "value": "Computer Networking Products",
+      "count": 9243
+    },
+    {
+      "value": "Animation and Post-production",
+      "count": 8916
+    },
+    {
+      "value": "Real Estate Agents and Brokers",
+      "count": 8740
+    },
+    {
+      "value": "Renewables & Environment",
+      "count": 8682
+    },
+    {
+      "value": "Government Relations Services",
+      "count": 8496
+    },
+    {
+      "value": "Wealth Management",
+      "count": 8425
+    },
+    {
+      "value": "Movies and Sound Recording",
+      "count": 8350
+    },
+    {
+      "value": "Building Construction",
+      "count": 8117
+    },
+    {
+      "value": "Glass, Ceramics and Concrete Manufacturing",
+      "count": 8099
+    },
+    {
+      "value": "Fundraising",
+      "count": 8039
+    },
+    {
+      "value": "Warehousing and Storage",
+      "count": 7735
+    },
+    {
+      "value": "Political Organizations",
+      "count": 7703
+    },
+    {
+      "value": "Retail Motor Vehicles",
+      "count": 7647
+    },
+    {
+      "value": "Platforms",
+      "count": 7615
+    },
+    {
+      "value": "Paper and Forest Product Manufacturing",
+      "count": 7576
+    },
+    {
+      "value": "Insurance Agencies and Brokerages",
+      "count": 7495
+    },
+    {
+      "value": "Marketing Automation",
+      "count": 7446
+    },
+    {
+      "value": "Home Health Care Services",
+      "count": 7358
+    },
+    {
+      "value": "Museums",
+      "count": 7238
+    },
+    {
+      "value": "Research",
+      "count": 7070
+    },
+    {
+      "value": "Technical and Vocational Training",
+      "count": 6999
+    },
+    {
+      "value": "Sports and Recreation Instruction",
+      "count": 6937
+    },
+    {
+      "value": "Aerospace",
+      "count": 6861
+    },
+    {
+      "value": "Solar Electric Power Generation",
+      "count": 6788
+    },
+    {
+      "value": "Public Health",
+      "count": 6782
+    },
+    {
+      "value": "International Affairs",
+      "count": 6545
+    },
+    {
+      "value": "Gambling Facilities and Casinos",
+      "count": 6437
+    },
+    {
+      "value": "Public Policy Offices",
+      "count": 6292
+    },
+    {
+      "value": "Agriculture, Construction, Mining Machinery Manufacturing",
+      "count": 6276
+    },
+    {
+      "value": "Community Services",
+      "count": 6065
+    },
+    {
+      "value": "Security Systems Services",
+      "count": 6006
+    },
+    {
+      "value": "Catering",
+      "count": 6002
+    },
+    {
+      "value": "Historical Sites",
+      "count": 5885
+    },
+    {
+      "value": "Physical, Occupational and Speech Therapists",
+      "count": 5838
+    },
+    {
+      "value": "Semiconductor Manufacturing",
+      "count": 5834
+    },
+    {
+      "value": "Landscaping Services",
+      "count": 5763
+    },
+    {
+      "value": "Dentists",
+      "count": 5757
+    },
+    {
+      "value": "Vehicle Repair and Maintenance",
+      "count": 5733
+    },
+    {
+      "value": "Repair and Maintenance",
+      "count": 5604
+    },
+    {
+      "value": "Specialty Trade Contractors",
+      "count": 5428
+    },
+    {
+      "value": "Robotics",
+      "count": 5148
+    },
+    {
+      "value": "Retail Furniture and Home Furnishings",
+      "count": 5069
+    },
+    {
+      "value": "Pet Services",
+      "count": 5059
+    },
+    {
+      "value": "Rehabilitation",
+      "count": 4985
+    },
+    {
+      "value": "Residential Building Construction",
+      "count": 4910
+    },
+    {
+      "value": "Wholesale Food and Beverage",
+      "count": 4899
+    },
+    {
+      "value": "Blockchain Services",
+      "count": 4786
+    },
+    {
+      "value": "Business/Productivity Software",
+      "count": 4714
+    },
+    {
+      "value": "Medical and Diagnostic Laboratories",
+      "count": 4711
+    },
+    {
+      "value": "Shipbuilding",
+      "count": 4677
+    },
+    {
+      "value": "Holding Companies",
+      "count": 4673
+    },
+    {
+      "value": "Jewelry",
+      "count": 4419
+    },
+    {
+      "value": "Commercial and Industrial Machinery Maintenance",
+      "count": 4379
+    },
+    {
+      "value": "Media and Telecommunications",
+      "count": 4358
+    },
+    {
+      "value": "Food Delivery",
+      "count": 4188
+    },
+    {
+      "value": "Hotels and Motels",
+      "count": 4176
+    },
+    {
+      "value": "Janitorial Services",
+      "count": 4149
+    },
+    {
+      "value": "Ranching",
+      "count": 4106
+    },
+    {
+      "value": "HVAC and Refrigeration Equipment Manufacturing",
+      "count": 4043
+    },
+    {
+      "value": "Industry Associations",
+      "count": 3997
+    },
+    {
+      "value": "Mobile Computing Software Products",
+      "count": 3949
+    },
+    {
+      "value": "Wireless Services",
+      "count": 3941
+    },
+    {
+      "value": "Energy Storage",
+      "count": 3815
+    },
+    {
+      "value": "Fire Protection",
+      "count": 3622
+    },
+    {
+      "value": "Horticulture",
+      "count": 3534
+    },
+    {
+      "value": "Personal Care Services",
+      "count": 3320
+    },
+    {
+      "value": "Glass Product Manufacturing",
+      "count": 3253
+    },
+    {
+      "value": "Security Guards and Patrol Services",
+      "count": 3116
+    },
+    {
+      "value": "Fisheries",
+      "count": 3066
+    },
+    {
+      "value": "Retail Art Dealers",
+      "count": 3041
+    },
+    {
+      "value": "Language Schools",
+      "count": 3035
+    },
+    {
+      "value": "Electric Power Transmission, Control, and Distribution",
+      "count": 3007
+    },
+    {
+      "value": "Armed Forces",
+      "count": 2958
+    },
+    {
+      "value": "Equipment Rental Services",
+      "count": 2945
+    },
+    {
+      "value": "Employee Benefits",
+      "count": 2936
+    },
+    {
+      "value": "Ground Passenger Transportation",
+      "count": 2929
+    },
+    {
+      "value": "Wholesale Motor Vehicles and Parts",
+      "count": 2927
+    },
+    {
+      "value": "Office Administration",
+      "count": 2911
+    },
+    {
+      "value": "Professional Organizations",
+      "count": 2871
+    },
+    {
+      "value": "Dairy Product Manufacturing",
+      "count": 2806
+    },
+    {
+      "value": "IT System Data Services",
+      "count": 2674
+    },
+    {
+      "value": "Wood Product Manufacturing",
+      "count": 2653
+    },
+    {
+      "value": "Caterers",
+      "count": 2626
+    },
+    {
+      "value": "Electric Power Generation",
+      "count": 2558
+    },
+    {
+      "value": "Wholesale Appliances, Electrical, and Electronics",
+      "count": 2537
+    },
+    {
+      "value": "Sales Automation",
+      "count": 2513
+    },
+    {
+      "value": "Natural Gas Distribution",
+      "count": 2491
+    },
+    {
+      "value": "Coffee",
+      "count": 2430
+    },
+    {
+      "value": "Embedded Software Products",
+      "count": 2410
+    },
+    {
+      "value": "Medical Devices",
+      "count": 2383
+    },
+    {
+      "value": "Motor Vehicle Parts Manufacturing",
+      "count": 2344
+    },
+    {
+      "value": "Fashion Accessories Manufacturing",
+      "count": 2298
+    },
+    {
+      "value": "Investment Advice",
+      "count": 2261
+    },
+    {
+      "value": "Movies, Videos and Sound",
+      "count": 2258
+    },
+    {
+      "value": "Leasing Residential Real Estate",
+      "count": 2254
+    },
+    {
+      "value": "Wholesale Chemical and Allied Products",
+      "count": 2250
+    },
+    {
+      "value": "Electric Lighting Equipment Manufacturing",
+      "count": 2185
+    },
+    {
+      "value": "Military",
+      "count": 2181
+    },
+    {
+      "value": "Building Finishing Contractors",
+      "count": 2120
+    },
+    {
+      "value": "Wholesale Machinery",
+      "count": 2100
+    },
+    {
+      "value": "Real Estate and Equipment Rental Services",
+      "count": 2074
+    },
+    {
+      "value": "Nursing Homes and Residential Care Facilities",
+      "count": 2073
+    },
+    {
+      "value": "Housing and Community Development",
+      "count": 2061
+    },
+    {
+      "value": "Services for the Elderly and Disabled",
+      "count": 2037
+    },
+    {
+      "value": "Oil, Gas, and Mining",
+      "count": 2036
+    },
+    {
+      "value": "Child Day Care Services",
+      "count": 2033
+    },
+    {
+      "value": "Building Structure and Exterior Contractors",
+      "count": 2023
+    },
+    {
+      "value": "Scientific Research and Development",
+      "count": 2023
+    },
+    {
+      "value": "Executive Search Services",
+      "count": 1996
+    },
+    {
+      "value": "Application Software",
+      "count": 1975
+    },
+    {
+      "value": "Community Development and Urban Planning",
+      "count": 1967
+    },
+    {
+      "value": "Building Equipment Contractors",
+      "count": 1944
+    },
+    {
+      "value": "Desktop Computing Software Products",
+      "count": 1899
+    },
+    {
+      "value": "Waste Treatment and Disposal",
+      "count": 1878
+    },
+    {
+      "value": "Wholesale Alcoholic Beverages",
+      "count": 1856
+    },
+    {
+      "value": "Confectionery",
+      "count": 1835
+    },
+    {
+      "value": "Wholesale Luxury Goods and Jewelry",
+      "count": 1806
+    },
+    {
+      "value": "Waste Collection",
+      "count": 1803
+    },
+    {
+      "value": "Golf Courses and Country Clubs",
+      "count": 1771
+    },
+    {
+      "value": "Foundries",
+      "count": 1761
+    },
+    {
+      "value": "Paint, Coating, and Adhesive Manufacturing",
+      "count": 1751
+    },
+    {
+      "value": "Wholesale Hardware, Plumbing, Heating Equipment",
+      "count": 1736
+    },
+    {
+      "value": "Space Research and Technology",
+      "count": 1729
+    },
+    {
+      "value": "Embedded Systems",
+      "count": 1708
+    },
+    {
+      "value": "Office Furniture and Fixtures Manufacturing",
+      "count": 1691
+    },
+    {
+      "value": "Retail Building Materials and Garden Equipment",
+      "count": 1677
+    },
+    {
+      "value": "Commercial and Service Industry Machinery Manufacturing",
+      "count": 1675
+    },
+    {
+      "value": "Architectural and Structural Metal Manufacturing",
+      "count": 1651
+    },
+    {
+      "value": "Measuring and Control Instrument Manufacturing",
+      "count": 1620
+    },
+    {
+      "value": "Tobacco Manufacturing",
+      "count": 1615
+    },
+    {
+      "value": "Eyewear",
+      "count": 1600
+    },
+    {
+      "value": "Metal Treatments",
+      "count": 1563
+    },
+    {
+      "value": "Agricultural Chemical Manufacturing",
+      "count": 1556
+    },
+    {
+      "value": "Dairy",
+      "count": 1518
+    },
+    {
+      "value": "Robot Manufacturing",
+      "count": 1517
+    },
+    {
+      "value": "Railroad Equipment Manufacturing",
+      "count": 1511
+    },
+    {
+      "value": "Conservation Programs",
+      "count": 1389
+    },
+    {
+      "value": "IT System Training and Support",
+      "count": 1366
+    },
+    {
+      "value": "Periodical Publishing",
+      "count": 1358
+    },
+    {
+      "value": "Loan Brokers",
+      "count": 1328
+    },
+    {
+      "value": "Metalworking Machinery Manufacturing",
+      "count": 1316
+    },
+    {
+      "value": "Household Services",
+      "count": 1286
+    },
+    {
+      "value": "Footwear Manufacturing",
+      "count": 1281
+    },
+    {
+      "value": "Assistive Technology",
+      "count": 1276
+    },
+    {
+      "value": "Water, Waste, Steam, and Air Conditioning Services",
+      "count": 1275
+    },
+    {
+      "value": "Climate Technology Product Manufacturing",
+      "count": 1233
+    },
+    {
+      "value": "Telephone Call Centers",
+      "count": 1211
+    },
+    {
+      "value": "Wholesale Metals and Minerals",
+      "count": 1178
+    },
+    {
+      "value": "Retail Florists",
+      "count": 1167
+    },
+    {
+      "value": "Forestry and Logging",
+      "count": 1161
+    },
+    {
+      "value": "Navigation and Mapping",
+      "count": 1157
+    },
+    {
+      "value": "Baked Goods Manufacturing",
+      "count": 1139
+    },
+    {
+      "value": "Mobile Food Services",
+      "count": 1130
+    },
+    {
+      "value": "Plastics and Rubber Product Manufacturing",
+      "count": 1130
+    },
+    {
+      "value": "Bars, Taverns, and Nightclubs",
+      "count": 1128
+    },
+    {
+      "value": "Construction Hardware Manufacturing",
+      "count": 1108
+    },
+    {
+      "value": "Sound Recording",
+      "count": 1108
+    },
+    {
+      "value": "Audio and Video Equipment Manufacturing",
+      "count": 1084
+    },
+    {
+      "value": "Chemical Raw Materials Manufacturing",
+      "count": 1069
+    },
+    {
+      "value": "Animal Feed Manufacturing",
+      "count": 1061
+    },
+    {
+      "value": "Rail Transportation",
+      "count": 1040
+    },
+    {
+      "value": "Wholesale Furniture and Home Furnishings",
+      "count": 1025
+    },
+    {
+      "value": "IT System Operations and Maintenance",
+      "count": 1009
+    },
+    {
+      "value": "Breweries",
+      "count": 1006
+    },
+    {
+      "value": "Chiropractors",
+      "count": 992
+    },
+    {
+      "value": "Optometrists",
+      "count": 985
+    },
+    {
+      "value": "Biometrics",
+      "count": 982
+    },
+    {
+      "value": "Leather Product Manufacturing",
+      "count": 972
+    },
+    {
+      "value": "Electronic and Precision Equipment Maintenance",
+      "count": 967
+    },
+    {
+      "value": "Primary Metal Manufacturing",
+      "count": 942
+    },
+    {
+      "value": "Physicians",
+      "count": 921
+    },
+    {
+      "value": "Wholesale Drugs and Sundries",
+      "count": 921
+    },
+    {
+      "value": "Highway, Street, and Bridge Construction",
+      "count": 920
+    },
+    {
+      "value": "Fine Arts Schools",
+      "count": 886
+    },
+    {
+      "value": "Wholesale Raw Farm Products",
+      "count": 872
+    },
+    {
+      "value": "Hospitals",
+      "count": 870
+    },
+    {
+      "value": "Retail Books and Printed News",
+      "count": 868
+    },
+    {
+      "value": "Theater Companies",
+      "count": 830
+    },
+    {
+      "value": "Utility System Construction",
+      "count": 828
+    },
+    {
+      "value": "Bed-and-Breakfasts, Hostels, Homestays",
+      "count": 808
+    },
+    {
+      "value": "Soap and Cleaning Product Manufacturing",
+      "count": 808
+    },
+    {
+      "value": "Wholesale Apparel and Sewing Supplies",
+      "count": 807
+    },
+    {
+      "value": "Wholesale Recyclable Materials",
+      "count": 792
+    },
+    {
+      "value": "Wholesale Petroleum and Petroleum Products",
+      "count": 789
+    },
+    {
+      "value": "Laundry and Drycleaning Services",
+      "count": 783
+    },
+    {
+      "value": "Emergency and Relief Services",
+      "count": 761
+    },
+    {
+      "value": "Cosmetology and Barber Schools",
+      "count": 760
+    },
+    {
+      "value": "Household and Institutional Furniture Manufacturing",
+      "count": 739
+    },
+    {
+      "value": "Wholesale Computer Equipment",
+      "count": 739
+    },
+    {
+      "value": "Trusts and Estates",
+      "count": 737
+    },
+    {
+      "value": "Coal Mining",
+      "count": 730
+    },
+    {
+      "value": "Clothing",
+      "count": 727
+    },
+    {
+      "value": "Transportation Programs",
+      "count": 722
+    },
+    {
+      "value": "Personal and Laundry Services",
+      "count": 668
+    },
+    {
+      "value": "Semiconductors",
+      "count": 666
+    },
+    {
+      "value": "Dance Companies",
+      "count": 635
+    },
+    {
+      "value": "Amusement Parks and Arcades",
+      "count": 632
+    },
+    {
+      "value": "Meat Products Manufacturing",
+      "count": 615
+    },
+    {
+      "value": "Distilleries",
+      "count": 605
+    },
+    {
+      "value": "Funds and Trusts",
+      "count": 602
+    },
+    {
+      "value": "Wholesale Paper Products",
+      "count": 600
+    },
+    {
+      "value": "Courts of Law",
+      "count": 597
+    },
+    {
+      "value": "Retail Musical Instruments",
+      "count": 589
+    },
+    {
+      "value": "Performing Arts and Spectator Sports",
+      "count": 587
+    },
+    {
+      "value": "Environmental Quality Programs",
+      "count": 574
+    },
+    {
+      "value": "Vocational Rehabilitation Services",
+      "count": 564
+    },
+    {
+      "value": "Economic Programs",
+      "count": 561
+    },
+    {
+      "value": "Insurance and Employee Benefit Funds",
+      "count": 560
+    },
+    {
+      "value": "Urban Transit Services",
+      "count": 550
+    },
+    {
+      "value": "Nonresidential Building Construction",
+      "count": 524
+    },
+    {
+      "value": "Communications Equipment Manufacturing",
+      "count": 486
+    },
+    {
+      "value": "Legislative Offices",
+      "count": 486
+    },
+    {
+      "value": "Credit Intermediation",
+      "count": 482
+    },
+    {
+      "value": "Oil Extraction",
+      "count": 481
+    },
+    {
+      "value": "Securities and Commodity Exchanges",
+      "count": 476
+    },
+    {
+      "value": "Sugar and Confectionery Product Manufacturing",
+      "count": 472
+    },
+    {
+      "value": "Rubber Products Manufacturing",
+      "count": 470
+    },
+    {
+      "value": "Turned Products and Fastener Manufacturing",
+      "count": 469
+    },
+    {
+      "value": "Seafood Product Manufacturing",
+      "count": 441
+    },
+    {
+      "value": "National Security",
+      "count": 415
+    },
+    {
+      "value": "Military and International Affairs",
+      "count": 412
+    },
+    {
+      "value": "Temporary Help Services",
+      "count": 401
+    },
+    {
+      "value": "Collection Agencies",
+      "count": 390
+    },
+    {
+      "value": "Engines and Power Transmission Equipment Manufacturing",
+      "count": 371
+    },
+    {
+      "value": "Flight Training",
+      "count": 367
+    },
+    {
+      "value": "Alternative Fuel Vehicle Manufacturing",
+      "count": 364
+    },
+    {
+      "value": "Transportation Equipment Manufacturing",
+      "count": 361
+    },
+    {
+      "value": "IT System Testing and Evaluation",
+      "count": 359
+    },
+    {
+      "value": "Ambulance Services",
+      "count": 346
+    },
+    {
+      "value": "Insurance Carriers",
+      "count": 325
+    },
+    {
+      "value": "Satellite Telecommunications",
+      "count": 319
+    },
+    {
+      "value": "Housing Programs",
+      "count": 315
+    },
+    {
+      "value": "Claims Adjusting, Actuarial Services",
+      "count": 298
+    },
+    {
+      "value": "Metal Ore Mining",
+      "count": 294
+    },
+    {
+      "value": "Outpatient Care Centers",
+      "count": 289
+    },
+    {
+      "value": "Wind Electric Power Generation",
+      "count": 280
+    },
+    {
+      "value": "Utilities Administration",
+      "count": 263
+    },
+    {
+      "value": "Supermarkets",
+      "count": 250
+    },
+    {
+      "value": "Wholesale Footwear",
+      "count": 248
+    },
+    {
+      "value": "IT System Installation and Disposal",
+      "count": 245
+    },
+    {
+      "value": "Fruit and Vegetable Preserves Manufacturing",
+      "count": 236
+    },
+    {
+      "value": "Boilers, Tanks, and Shipping Container Manufacturing",
+      "count": 235
+    },
+    {
+      "value": "Mattress and Blinds Manufacturing",
+      "count": 229
+    },
+    {
+      "value": "Retail Gasoline",
+      "count": 212
+    },
+    {
+      "value": "Nuclear Electric Power Generation",
+      "count": 208
+    },
+    {
+      "value": "Nonmetallic Mineral Mining",
+      "count": 202
+    },
+    {
+      "value": "Zoos and Botanical Gardens",
+      "count": 200
+    },
+    {
+      "value": "Public Assistance Programs",
+      "count": 187
+    },
+    {
+      "value": "Spring and Wire Product Manufacturing",
+      "count": 181
+    },
+    {
+      "value": "Metal Valve, Ball, and Roller Manufacturing",
+      "count": 180
+    },
+    {
+      "value": "Reupholstery and Furniture Repair",
+      "count": 179
+    },
+    {
+      "value": "Clay and Refractory Products Manufacturing",
+      "count": 153
+    },
+    {
+      "value": "Wholesale Photography Equipment and Supplies",
+      "count": 141
+    },
+    {
+      "value": "Cutlery and Handtool Manufacturing",
+      "count": 132
+    },
+    {
+      "value": "Subdivision of Land",
+      "count": 126
+    },
+    {
+      "value": "Hydroelectric Power Generation",
+      "count": 119
+    },
+    {
+      "value": "Racetracks",
+      "count": 111
+    },
+    {
+      "value": "Postal Services",
+      "count": 110
+    },
+    {
+      "value": "Skiing Facilities",
+      "count": 103
+    },
+    {
+      "value": "Women's Handbag Manufacturing",
+      "count": 97
+    },
+    {
+      "value": "Pension Funds",
+      "count": 94
+    },
+    {
+      "value": "Ranching and Fisheries",
+      "count": 92
+    },
+    {
+      "value": "Retail Recyclable Materials and Used Merchandise",
+      "count": 92
+    },
+    {
+      "value": "Oil and Coal Product Manufacturing",
+      "count": 77
+    },
+    {
+      "value": "Footwear and Leather Goods Repair",
+      "count": 68
+    },
+    {
+      "value": "Fuel Cell Manufacturing",
+      "count": 63
+    },
+    {
+      "value": "Smart Meter Manufacturing",
+      "count": 62
+    },
+    {
+      "value": "Magnetic and Optical Media Manufacturing",
+      "count": 60
+    },
+    {
+      "value": "Lime and Gypsum Products Manufacturing",
+      "count": 52
+    },
+    {
+      "value": "Circuses and Magic Shows",
+      "count": 46
+    },
+    {
+      "value": "Artificial Rubber and Synthetic Fiber Manufacturing",
+      "count": 43
+    },
+    {
+      "value": "Correctional Institutions",
+      "count": 43
+    },
+    {
+      "value": "Natural Gas Extraction",
+      "count": 29
+    },
+    {
+      "value": "Savings Institutions",
+      "count": 26
+    },
+    {
+      "value": "Secretarial Schools",
+      "count": 26
+    },
+    {
+      "value": "Family Planning Centers",
+      "count": 25
+    },
+    {
+      "value": "Cable and Satellite Programming",
+      "count": 24
+    },
+    {
+      "value": "Technology",
+      "count": 5
+    },
+    {
+      "value": "Media",
+      "count": 3
+    },
+    {
+      "value": "Apparel & Accessories",
+      "count": 2
+    },
+    {
+      "value": "Biomedical Research",
+      "count": 2
+    },
+    {
+      "value": "Clinical Laboratory",
+      "count": 2
+    },
+    {
+      "value": "Hearing Aids",
+      "count": 2
+    },
+    {
+      "value": "IT Consulting",
+      "count": 2
+    },
+    {
+      "value": "IT Services",
+      "count": 2
+    },
+    {
+      "value": "Life Sciences",
+      "count": 2
+    },
+    {
+      "value": "Medical Research",
+      "count": 2
+    },
+    {
+      "value": "Semiconductor equipment",
+      "count": 2
+    },
+    {
+      "value": "Specialty Finance",
+      "count": 2
+    },
+    {
+      "value": "Aerospace & Defense",
+      "count": 1
+    },
+    {
+      "value": "Alternative investments",
+      "count": 1
+    },
+    {
+      "value": "Asset-Based Lending",
+      "count": 1
+    },
+    {
+      "value": "Audiology Services",
+      "count": 1
+    },
+    {
+      "value": "Automation",
+      "count": 1
+    },
+    {
+      "value": "Automotive software",
+      "count": 1
+    },
+    {
+      "value": "Biomass",
+      "count": 1
+    },
+    {
+      "value": "BPO",
+      "count": 1
+    },
+    {
+      "value": "Broadband",
+      "count": 1
+    },
+    {
+      "value": "Building management software",
+      "count": 1
+    },
+    {
+      "value": "Building Products & Equipment",
+      "count": 1
+    },
+    {
+      "value": "Business Brokerage",
+      "count": 1
+    },
+    {
+      "value": "Business Development Company",
+      "count": 1
+    },
+    {
+      "value": "Business Process Outsourcing",
+      "count": 1
+    },
+    {
+      "value": "Cable",
+      "count": 1
+    },
+    {
+      "value": "Casinos",
+      "count": 1
+    },
+    {
+      "value": "Ceramics",
+      "count": 1
+    },
+    {
+      "value": "Certification",
+      "count": 1
+    },
+    {
+      "value": "Claims Management",
+      "count": 1
+    },
+    {
+      "value": "Climate and Energy Solutions",
+      "count": 1
+    },
+    {
+      "value": "Cloud Services",
+      "count": 1
+    },
+    {
+      "value": "Commercial Banking",
+      "count": 1
+    },
+    {
+      "value": "Community Health",
+      "count": 1
+    },
+    {
+      "value": "Convenience stores",
+      "count": 1
+    },
+    {
+      "value": "Cryptography",
+      "count": 1
+    },
+    {
+      "value": "Data intelligence",
+      "count": 1
+    },
+    {
+      "value": "Digital Payments",
+      "count": 1
+    },
+    {
+      "value": "Direct Lending",
+      "count": 1
+    },
+    {
+      "value": "Direct Sales / Multi-Level Marketing",
+      "count": 1
+    },
+    {
+      "value": "Durable Medical Equipment",
+      "count": 1
+    },
+    {
+      "value": "E-commerce Automation",
+      "count": 1
+    },
+    {
+      "value": "Energy services",
+      "count": 1
+    },
+    {
+      "value": "Engineering Education",
+      "count": 1
+    },
+    {
+      "value": "Equipment Finance",
+      "count": 1
+    },
+    {
+      "value": "Fashion accessories",
+      "count": 1
+    },
+    {
+      "value": "Fiber Broadband",
+      "count": 1
+    },
+    {
+      "value": "Fire & Security",
+      "count": 1
+    },
+    {
+      "value": "FoodTech",
+      "count": 1
+    },
+    {
+      "value": "Forensic Accounting",
+      "count": 1
+    },
+    {
+      "value": "Franchising",
+      "count": 1
+    },
+    {
+      "value": "Fuel/gasoline",
+      "count": 1
+    },
+    {
+      "value": "Genomics",
+      "count": 1
+    },
+    {
+      "value": "Grocery Retail",
+      "count": 1
+    },
+    {
+      "value": "Health & Wellness",
+      "count": 1
+    },
+    {
+      "value": "Healthcare IT",
+      "count": 1
+    },
+    {
+      "value": "Hearing Care",
+      "count": 1
+    },
+    {
+      "value": "Home Health / Elder & Disabled Care",
+      "count": 1
+    },
+    {
+      "value": "Hotels",
+      "count": 1
+    },
+    {
+      "value": "HVAC",
+      "count": 1
+    },
+    {
+      "value": "Identity & Access Management",
+      "count": 1
+    },
+    {
+      "value": "Imaging",
+      "count": 1
+    },
+    {
+      "value": "Industrial Components",
+      "count": 1
+    },
+    {
+      "value": "Industrial equipment",
+      "count": 1
+    },
+    {
+      "value": "Information management",
+      "count": 1
+    },
+    {
+      "value": "Inspection",
+      "count": 1
+    },
+    {
+      "value": "Internet Retail / E-commerce",
+      "count": 1
+    },
+    {
+      "value": "Internet Service Provider",
+      "count": 1
+    },
+    {
+      "value": "Laboratory Automation",
+      "count": 1
+    },
+    {
+      "value": "Laboratory Services",
+      "count": 1
+    },
+    {
+      "value": "Laboratory Testing",
+      "count": 1
+    },
+    {
+      "value": "Library automation",
+      "count": 1
+    },
+    {
+      "value": "Library software",
+      "count": 1
+    },
+    {
+      "value": "Local Government",
+      "count": 1
+    },
+    {
+      "value": "M&A Communications",
+      "count": 1
+    },
+    {
+      "value": "Manufactured housing communities",
+      "count": 1
+    },
+    {
+      "value": "Marinas",
+      "count": 1
+    },
+    {
+      "value": "Medical Education",
+      "count": 1
+    },
+    {
+      "value": "Medical Technology",
+      "count": 1
+    },
+    {
+      "value": "Medical/Integrative Medicine",
+      "count": 1
+    },
+    {
+      "value": "Mergers & Acquisitions",
+      "count": 1
+    },
+    {
+      "value": "Mobile App",
+      "count": 1
+    },
+    {
+      "value": "Municipal Services",
+      "count": 1
+    },
+    {
+      "value": "Network Services",
+      "count": 1
+    },
+    {
+      "value": "Non-destructive testing",
+      "count": 1
+    },
+    {
+      "value": "Nutritional Supplements",
+      "count": 1
+    },
+    {
+      "value": "Office Equipment",
+      "count": 1
+    },
+    {
+      "value": "Optical instruments",
+      "count": 1
+    },
+    {
+      "value": "Packaged Foods",
+      "count": 1
+    },
+    {
+      "value": "Pediatric Care",
+      "count": 1
+    },
+    {
+      "value": "Precision instruments",
+      "count": 1
+    },
+    {
+      "value": "Prescribed Pediatric Extended Care",
+      "count": 1
+    },
+    {
+      "value": "Private debt",
+      "count": 1
+    },
+    {
+      "value": "Private equity",
+      "count": 1
+    },
+    {
+      "value": "Productivity Software",
+      "count": 1
+    },
+    {
+      "value": "Public Administration",
+      "count": 1
+    },
+    {
+      "value": "Public Sector",
+      "count": 1
+    },
+    {
+      "value": "Radio frequency",
+      "count": 1
+    },
+    {
+      "value": "Real Estate Investment Trust",
+      "count": 1
+    },
+    {
+      "value": "Real estate technology",
+      "count": 1
+    },
+    {
+      "value": "Refrigeration",
+      "count": 1
+    },
+    {
+      "value": "Retail Banking",
+      "count": 1
+    },
+    {
+      "value": "Rugged Computing",
+      "count": 1
+    },
+    {
+      "value": "RV resorts",
+      "count": 1
+    },
+    {
+      "value": "Smart Cards",
+      "count": 1
+    },
+    {
+      "value": "Social Care",
+      "count": 1
+    },
+    {
+      "value": "Solar Energy",
+      "count": 1
+    },
+    {
+      "value": "Space Systems",
+      "count": 1
+    },
+    {
+      "value": "Streaming",
+      "count": 1
+    },
+    {
+      "value": "Structured Finance",
+      "count": 1
+    },
+    {
+      "value": "Sustainability Services",
+      "count": 1
+    },
+    {
+      "value": "Systems Integration",
+      "count": 1
+    },
+    {
+      "value": "Testing",
+      "count": 1
+    },
+    {
+      "value": "Vendor Finance",
+      "count": 1
+    },
+    {
+      "value": "Wind",
+      "count": 1
+    },
+    {
+      "value": "X-ray technology",
+      "count": 1
+    },
+    {
+      "value": "Corporate Banking",
+      "count": 0
+    },
+    {
+      "value": "Mortgage banking",
+      "count": 0
+    },
+    {
+      "value": "Mortgage lending",
+      "count": 0
+    },
+    {
+      "value": "Retirement services",
+      "count": 0
+    },
+    {
+      "value": "Transaction Banking",
+      "count": 0
+    }
   ],
-  "countries": [
-    "Afghanistan",
-    "Albania",
-    "Algeria",
-    "American Samoa",
-    "Andorra",
-    "Angola",
-    "Anguilla",
-    "Antarctica",
-    "Antigua and Barbuda",
-    "Argentina",
-    "Armenia",
-    "Aruba",
-    "Australia",
-    "Austria",
-    "Azerbaijan",
-    "Bahamas",
-    "Bahrain",
-    "Bangladesh",
-    "Barbados",
-    "Belarus",
-    "Belgium",
-    "Belize",
-    "Benin",
-    "Bermuda",
-    "Bhutan",
-    "Bolivia",
-    "Bosnia and Herzegovina",
-    "Botswana",
-    "Brazil",
-    "British Virgin Islands",
-    "Bulgaria",
-    "Burkina Faso",
-    "Burundi",
-    "Cambodia",
-    "Cameroon",
-    "Canada",
-    "Cayman Islands",
-    "Central African Republic",
-    "Chad",
-    "Chile",
-    "China",
-    "Cocos (Keeling) Islands",
-    "Colombia",
-    "Comoros",
-    "Cook Islands",
-    "Costa Rica",
-    "Croatia",
-    "Cuba",
-    "Curaçao",
-    "Cyprus",
-    "Czech Republic",
-    "Czechia",
-    "Côte d'Ivoire",
-    "Democratic Republic of the Congo",
-    "Denmark",
-    "Djibouti",
-    "Dominica",
-    "Dominican Republic",
-    "DR Congo",
-    "Ecuador",
-    "Egypt",
-    "El Salvador",
-    "Equatorial Guinea",
-    "Eritrea",
-    "Estonia",
-    "Eswatini",
-    "Ethiopia",
-    "Falkland Islands",
-    "Faroe Islands",
-    "Federated States of Micronesia",
-    "Fiji",
-    "Finland",
-    "France",
-    "French Guiana",
-    "French Polynesia",
-    "French Southern Territories",
-    "Gabon",
-    "Gambia",
-    "Georgia",
-    "Germany",
-    "Ghana",
-    "Gibraltar",
-    "Greece",
-    "Greenland",
-    "Grenada",
-    "Guadeloupe",
-    "Guam",
-    "Guatemala",
-    "Guernsey",
-    "Guinea",
-    "Guinea-Bissau",
-    "Guyana",
-    "Haiti",
-    "Honduras",
-    "Hong Kong",
-    "Hong Kong S.A.R.",
-    "Hungary",
-    "Iceland",
-    "India",
-    "Indonesia",
-    "Iran",
-    "Iraq",
-    "Ireland",
-    "Isle of Man",
-    "Israel",
-    "Italy",
-    "Jamaica",
-    "Japan",
-    "Jersey",
-    "Jordan",
-    "Kazakhstan",
-    "Kenya",
-    "Kiribati",
-    "Kosovo",
-    "Kuwait",
-    "Kyrgyzstan",
-    "Laos",
-    "Latvia",
-    "Lebanon",
-    "Lesotho",
-    "Liberia",
-    "Libya",
-    "Liechtenstein",
-    "Lithuania",
-    "Luxembourg",
-    "Macau",
-    "Madagascar",
-    "Malawi",
-    "Malaysia",
-    "Maldives",
-    "Mali",
-    "Malta",
-    "Marshall Islands",
-    "Martinique",
-    "Mauritania",
-    "Mauritius",
-    "Mexico",
-    "Moldova",
-    "Monaco",
-    "Mongolia",
-    "Montenegro",
-    "Montserrat",
-    "Morocco",
-    "Mozambique",
-    "Myanmar",
-    "Namibia",
-    "Nauru",
-    "Nepal",
-    "Netherlands",
-    "New Caledonia",
-    "New Zealand",
-    "Nicaragua",
-    "Niger",
-    "Nigeria",
-    "Niue",
-    "Norfolk Island",
-    "North Korea",
-    "North Macedonia",
-    "Northern Mariana Islands",
-    "Norway",
-    "Oman",
-    "Pakistan",
-    "Palau",
-    "Palestine",
-    "Panama",
-    "Papua New Guinea",
-    "Paraguay",
-    "Peru",
-    "Philippines",
-    "Poland",
-    "Portugal",
-    "Puerto Rico",
-    "Qatar",
-    "Republic of the Congo",
-    "Romania",
-    "Russia",
-    "Rwanda",
-    "Réunion",
-    "Saint Kitts and Nevis",
-    "Saint Lucia",
-    "Saint Vincent and the Grenadines",
-    "Samoa",
-    "San Marino",
-    "Sao Tome and Principe",
-    "Saudi Arabia",
-    "Senegal",
-    "Serbia",
-    "Seychelles",
-    "Sierra Leone",
-    "Singapore",
-    "Sint Maarten",
-    "Slovakia",
-    "Slovenia",
-    "Solomon Islands",
-    "Somalia",
-    "South Africa",
-    "South Korea",
-    "South Sudan",
-    "Spain",
-    "Sri Lanka",
-    "Sudan",
-    "Suriname",
-    "Svalbard and Jan Mayen",
-    "Sweden",
-    "Switzerland",
-    "Syria",
-    "Taiwan",
-    "Tajikistan",
-    "Tanzania",
-    "Thailand",
-    "The Bahamas",
-    "Timor-Leste",
-    "Togo",
-    "Tonga",
-    "Trinidad and Tobago",
-    "Tunisia",
-    "Turkey",
-    "Turkmenistan",
-    "Turks and Caicos Islands",
-    "Tuvalu",
-    "Türkiye",
-    "Uganda",
-    "Ukraine",
-    "United Arab Emirates",
-    "United Kingdom",
-    "United States",
-    "United States Virgin Islands",
-    "Uruguay",
-    "Uzbekistan",
-    "Vanuatu",
-    "Vatican",
-    "Venezuela",
-    "Vietnam",
-    "Western Sahara",
-    "Yemen",
-    "Zambia",
-    "Zimbabwe"
-  ],
+  "countries": {
+    "Afghanistan": [
+      "Afghanistan"
+    ],
+    "Albania": [
+      "Albania"
+    ],
+    "Algeria": [
+      "Algeria"
+    ],
+    "American Samoa": [
+      "American Samoa"
+    ],
+    "Andorra": [
+      "Andorra"
+    ],
+    "Angola": [
+      "Angola"
+    ],
+    "Anguilla": [
+      "Anguilla"
+    ],
+    "Antarctica": [
+      "Antarctica"
+    ],
+    "Antigua and Barbuda": [
+      "Antigua and Barbuda"
+    ],
+    "Argentina": [
+      "Argentina"
+    ],
+    "Armenia": [
+      "Armenia"
+    ],
+    "Aruba": [
+      "Aruba"
+    ],
+    "Australia": [
+      "Australia"
+    ],
+    "Austria": [
+      "Austria"
+    ],
+    "Azerbaijan": [
+      "Azerbaijan"
+    ],
+    "Bahamas": [
+      "Bahamas",
+      "The Bahamas"
+    ],
+    "Bahrain": [
+      "Bahrain"
+    ],
+    "Bangladesh": [
+      "Bangladesh"
+    ],
+    "Barbados": [
+      "Barbados"
+    ],
+    "Belarus": [
+      "Belarus"
+    ],
+    "Belgium": [
+      "Belgium"
+    ],
+    "Belize": [
+      "Belize"
+    ],
+    "Benin": [
+      "Benin"
+    ],
+    "Bermuda": [
+      "Bermuda"
+    ],
+    "Bhutan": [
+      "Bhutan"
+    ],
+    "Bolivia": [
+      "Bolivia"
+    ],
+    "Bosnia and Herzegovina": [
+      "Bosnia and Herzegovina"
+    ],
+    "Botswana": [
+      "Botswana"
+    ],
+    "Brazil": [
+      "Brazil"
+    ],
+    "British Virgin Islands": [
+      "British Virgin Islands"
+    ],
+    "Bulgaria": [
+      "Bulgaria"
+    ],
+    "Burkina Faso": [
+      "Burkina Faso"
+    ],
+    "Burundi": [
+      "Burundi"
+    ],
+    "Cambodia": [
+      "Cambodia"
+    ],
+    "Cameroon": [
+      "Cameroon"
+    ],
+    "Canada": [
+      "Canada"
+    ],
+    "Cayman Islands": [
+      "Cayman Islands"
+    ],
+    "Central African Republic": [
+      "Central African Republic"
+    ],
+    "Chad": [
+      "Chad"
+    ],
+    "Chile": [
+      "Chile"
+    ],
+    "China": [
+      "China"
+    ],
+    "Cocos (Keeling) Islands": [
+      "Cocos (Keeling) Islands"
+    ],
+    "Colombia": [
+      "Colombia"
+    ],
+    "Comoros": [
+      "Comoros"
+    ],
+    "Cook Islands": [
+      "Cook Islands"
+    ],
+    "Costa Rica": [
+      "Costa Rica"
+    ],
+    "Croatia": [
+      "Croatia"
+    ],
+    "Cuba": [
+      "Cuba"
+    ],
+    "Curaçao": [
+      "Curaçao"
+    ],
+    "Cyprus": [
+      "Cyprus"
+    ],
+    "Czech Republic": [
+      "Czech Republic",
+      "Czechia"
+    ],
+    "Côte d'Ivoire": [
+      "Côte d'Ivoire"
+    ],
+    "Denmark": [
+      "Denmark"
+    ],
+    "Djibouti": [
+      "Djibouti"
+    ],
+    "Dominica": [
+      "Dominica"
+    ],
+    "Dominican Republic": [
+      "Dominican Republic"
+    ],
+    "DR Congo": [
+      "DR Congo",
+      "Democratic Republic of the Congo"
+    ],
+    "Ecuador": [
+      "Ecuador"
+    ],
+    "Egypt": [
+      "Egypt"
+    ],
+    "El Salvador": [
+      "El Salvador"
+    ],
+    "Equatorial Guinea": [
+      "Equatorial Guinea"
+    ],
+    "Eritrea": [
+      "Eritrea"
+    ],
+    "Estonia": [
+      "Estonia"
+    ],
+    "Eswatini": [
+      "Eswatini"
+    ],
+    "Ethiopia": [
+      "Ethiopia"
+    ],
+    "Falkland Islands": [
+      "Falkland Islands"
+    ],
+    "Faroe Islands": [
+      "Faroe Islands"
+    ],
+    "Federated States of Micronesia": [
+      "Federated States of Micronesia"
+    ],
+    "Fiji": [
+      "Fiji"
+    ],
+    "Finland": [
+      "Finland"
+    ],
+    "France": [
+      "France"
+    ],
+    "French Guiana": [
+      "French Guiana"
+    ],
+    "French Polynesia": [
+      "French Polynesia"
+    ],
+    "French Southern Territories": [
+      "French Southern Territories"
+    ],
+    "Gabon": [
+      "Gabon"
+    ],
+    "Gambia": [
+      "Gambia"
+    ],
+    "Georgia": [
+      "Georgia"
+    ],
+    "Germany": [
+      "Germany"
+    ],
+    "Ghana": [
+      "Ghana"
+    ],
+    "Gibraltar": [
+      "Gibraltar"
+    ],
+    "Greece": [
+      "Greece"
+    ],
+    "Greenland": [
+      "Greenland"
+    ],
+    "Grenada": [
+      "Grenada"
+    ],
+    "Guadeloupe": [
+      "Guadeloupe"
+    ],
+    "Guam": [
+      "Guam"
+    ],
+    "Guatemala": [
+      "Guatemala"
+    ],
+    "Guernsey": [
+      "Guernsey"
+    ],
+    "Guinea": [
+      "Guinea"
+    ],
+    "Guinea-Bissau": [
+      "Guinea-Bissau"
+    ],
+    "Guyana": [
+      "Guyana"
+    ],
+    "Haiti": [
+      "Haiti"
+    ],
+    "Honduras": [
+      "Honduras"
+    ],
+    "Hong Kong": [
+      "Hong Kong",
+      "Hong Kong S.A.R."
+    ],
+    "Hungary": [
+      "Hungary"
+    ],
+    "Iceland": [
+      "Iceland"
+    ],
+    "India": [
+      "India"
+    ],
+    "Indonesia": [
+      "Indonesia"
+    ],
+    "Iran": [
+      "Iran"
+    ],
+    "Iraq": [
+      "Iraq"
+    ],
+    "Ireland": [
+      "Ireland"
+    ],
+    "Isle of Man": [
+      "Isle of Man"
+    ],
+    "Israel": [
+      "Israel"
+    ],
+    "Italy": [
+      "Italy"
+    ],
+    "Jamaica": [
+      "Jamaica"
+    ],
+    "Japan": [
+      "Japan"
+    ],
+    "Jersey": [
+      "Jersey"
+    ],
+    "Jordan": [
+      "Jordan"
+    ],
+    "Kazakhstan": [
+      "Kazakhstan"
+    ],
+    "Kenya": [
+      "Kenya"
+    ],
+    "Kiribati": [
+      "Kiribati"
+    ],
+    "Kosovo": [
+      "Kosovo"
+    ],
+    "Kuwait": [
+      "Kuwait"
+    ],
+    "Kyrgyzstan": [
+      "Kyrgyzstan"
+    ],
+    "Laos": [
+      "Laos"
+    ],
+    "Latvia": [
+      "Latvia"
+    ],
+    "Lebanon": [
+      "Lebanon"
+    ],
+    "Lesotho": [
+      "Lesotho"
+    ],
+    "Liberia": [
+      "Liberia"
+    ],
+    "Libya": [
+      "Libya"
+    ],
+    "Liechtenstein": [
+      "Liechtenstein"
+    ],
+    "Lithuania": [
+      "Lithuania"
+    ],
+    "Luxembourg": [
+      "Luxembourg"
+    ],
+    "Macau": [
+      "Macau"
+    ],
+    "Madagascar": [
+      "Madagascar"
+    ],
+    "Malawi": [
+      "Malawi"
+    ],
+    "Malaysia": [
+      "Malaysia"
+    ],
+    "Maldives": [
+      "Maldives"
+    ],
+    "Mali": [
+      "Mali"
+    ],
+    "Malta": [
+      "Malta"
+    ],
+    "Marshall Islands": [
+      "Marshall Islands"
+    ],
+    "Martinique": [
+      "Martinique"
+    ],
+    "Mauritania": [
+      "Mauritania"
+    ],
+    "Mauritius": [
+      "Mauritius"
+    ],
+    "Mexico": [
+      "Mexico"
+    ],
+    "Moldova": [
+      "Moldova"
+    ],
+    "Monaco": [
+      "Monaco"
+    ],
+    "Mongolia": [
+      "Mongolia"
+    ],
+    "Montenegro": [
+      "Montenegro"
+    ],
+    "Montserrat": [
+      "Montserrat"
+    ],
+    "Morocco": [
+      "Morocco"
+    ],
+    "Mozambique": [
+      "Mozambique"
+    ],
+    "Myanmar": [
+      "Myanmar"
+    ],
+    "Namibia": [
+      "Namibia"
+    ],
+    "Nauru": [
+      "Nauru"
+    ],
+    "Nepal": [
+      "Nepal"
+    ],
+    "Netherlands": [
+      "Netherlands",
+      "The Netherlands"
+    ],
+    "New Caledonia": [
+      "New Caledonia"
+    ],
+    "New Zealand": [
+      "New Zealand"
+    ],
+    "Nicaragua": [
+      "Nicaragua"
+    ],
+    "Niger": [
+      "Niger"
+    ],
+    "Nigeria": [
+      "Nigeria"
+    ],
+    "Niue": [
+      "Niue"
+    ],
+    "Norfolk Island": [
+      "Norfolk Island"
+    ],
+    "North Korea": [
+      "North Korea"
+    ],
+    "North Macedonia": [
+      "North Macedonia"
+    ],
+    "Northern Mariana Islands": [
+      "Northern Mariana Islands"
+    ],
+    "Norway": [
+      "Norway"
+    ],
+    "Oman": [
+      "Oman"
+    ],
+    "Pakistan": [
+      "Pakistan"
+    ],
+    "Palau": [
+      "Palau"
+    ],
+    "Palestine": [
+      "Palestine"
+    ],
+    "Panama": [
+      "Panama"
+    ],
+    "Papua New Guinea": [
+      "Papua New Guinea"
+    ],
+    "Paraguay": [
+      "Paraguay"
+    ],
+    "Peru": [
+      "Peru"
+    ],
+    "Philippines": [
+      "Philippines"
+    ],
+    "Poland": [
+      "Poland"
+    ],
+    "Portugal": [
+      "Portugal"
+    ],
+    "Puerto Rico": [
+      "Puerto Rico"
+    ],
+    "Qatar": [
+      "Qatar"
+    ],
+    "Republic of the Congo": [
+      "Republic of the Congo"
+    ],
+    "Romania": [
+      "Romania"
+    ],
+    "Russia": [
+      "Russia",
+      "Russian Federation"
+    ],
+    "Rwanda": [
+      "Rwanda"
+    ],
+    "Réunion": [
+      "Réunion"
+    ],
+    "Saint Kitts and Nevis": [
+      "Saint Kitts and Nevis"
+    ],
+    "Saint Lucia": [
+      "Saint Lucia"
+    ],
+    "Saint Vincent and the Grenadines": [
+      "Saint Vincent and the Grenadines"
+    ],
+    "Samoa": [
+      "Samoa"
+    ],
+    "San Marino": [
+      "San Marino"
+    ],
+    "Sao Tome and Principe": [
+      "Sao Tome and Principe"
+    ],
+    "Saudi Arabia": [
+      "Saudi Arabia"
+    ],
+    "Senegal": [
+      "Senegal"
+    ],
+    "Serbia": [
+      "Serbia"
+    ],
+    "Seychelles": [
+      "Seychelles"
+    ],
+    "Sierra Leone": [
+      "Sierra Leone"
+    ],
+    "Singapore": [
+      "Singapore"
+    ],
+    "Sint Maarten": [
+      "Sint Maarten"
+    ],
+    "Slovakia": [
+      "Slovakia"
+    ],
+    "Slovenia": [
+      "Slovenia"
+    ],
+    "Solomon Islands": [
+      "Solomon Islands"
+    ],
+    "Somalia": [
+      "Somalia"
+    ],
+    "South Africa": [
+      "South Africa"
+    ],
+    "South Korea": [
+      "South Korea",
+      "Republic of Korea"
+    ],
+    "South Sudan": [
+      "South Sudan"
+    ],
+    "Spain": [
+      "Spain"
+    ],
+    "Sri Lanka": [
+      "Sri Lanka"
+    ],
+    "Sudan": [
+      "Sudan"
+    ],
+    "Suriname": [
+      "Suriname"
+    ],
+    "Svalbard and Jan Mayen": [
+      "Svalbard and Jan Mayen"
+    ],
+    "Sweden": [
+      "Sweden"
+    ],
+    "Switzerland": [
+      "Switzerland"
+    ],
+    "Syria": [
+      "Syria"
+    ],
+    "Taiwan": [
+      "Taiwan"
+    ],
+    "Tajikistan": [
+      "Tajikistan"
+    ],
+    "Tanzania": [
+      "Tanzania"
+    ],
+    "Thailand": [
+      "Thailand"
+    ],
+    "Timor-Leste": [
+      "Timor-Leste"
+    ],
+    "Togo": [
+      "Togo"
+    ],
+    "Tonga": [
+      "Tonga"
+    ],
+    "Trinidad and Tobago": [
+      "Trinidad and Tobago"
+    ],
+    "Tunisia": [
+      "Tunisia"
+    ],
+    "Turkey": [
+      "Turkey",
+      "Türkiye"
+    ],
+    "Turkmenistan": [
+      "Turkmenistan"
+    ],
+    "Turks and Caicos Islands": [
+      "Turks and Caicos Islands"
+    ],
+    "Tuvalu": [
+      "Tuvalu"
+    ],
+    "Uganda": [
+      "Uganda"
+    ],
+    "Ukraine": [
+      "Ukraine"
+    ],
+    "United Arab Emirates": [
+      "United Arab Emirates"
+    ],
+    "United Kingdom": [
+      "United Kingdom",
+      "UK"
+    ],
+    "United States": [
+      "United States",
+      "US",
+      "USA",
+      "United States of America"
+    ],
+    "United States Virgin Islands": [
+      "United States Virgin Islands"
+    ],
+    "Uruguay": [
+      "Uruguay"
+    ],
+    "Uzbekistan": [
+      "Uzbekistan"
+    ],
+    "Vanuatu": [
+      "Vanuatu"
+    ],
+    "Vatican": [
+      "Vatican"
+    ],
+    "Venezuela": [
+      "Venezuela"
+    ],
+    "Vietnam": [
+      "Vietnam",
+      "Viet Nam"
+    ],
+    "Western Sahara": [
+      "Western Sahara"
+    ],
+    "Yemen": [
+      "Yemen"
+    ],
+    "Zambia": [
+      "Zambia"
+    ],
+    "Zimbabwe": [
+      "Zimbabwe"
+    ]
+  },
   "minimum_seniorities": [
     "Individual Contributor",
     "Senior Individual Contributor",
